@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T14:01:33.642Z",
- "from": "2026-12-03",
- "to": "2026-12-16",
+ "updated": "2026-12-18T14:01:47.580Z",
+ "from": "2026-12-04",
+ "to": "2026-12-17",
  "source": "English Wikipedia page views",
  "dishes": [
   {
@@ -10,9 +10,9 @@
    "id": "53065",
    "recipe": "Sushi",
    "thumb": "https://www.themealdb.com/images/media/meals/g046bb1663960946.jpg",
-   "views7": 13220,
-   "prev7": 10283,
-   "change": 29
+   "views7": 17055,
+   "prev7": 10336,
+   "change": 65
   },
   {
    "dish": "Pizza",
@@ -20,9 +20,9 @@
    "id": "53014",
    "recipe": "Pizza Express Margherita",
    "thumb": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg",
-   "views7": 12548,
-   "prev7": 12282,
-   "change": 2
+   "views7": 12870,
+   "prev7": 12551,
+   "change": 3
   },
   {
    "dish": "Beef Wellington",
@@ -30,9 +30,9 @@
    "id": "52803",
    "recipe": "Beef Wellington",
    "thumb": "https://www.themealdb.com/images/media/meals/vvpprx1487325699.jpg",
-   "views7": 9447,
-   "prev7": 8692,
-   "change": 9
+   "views7": 9497,
+   "prev7": 8808,
+   "change": 8
   },
   {
    "dish": "Hamburger",
@@ -40,9 +40,9 @@
    "id": "53099",
    "recipe": "Aussie Burgers",
    "thumb": "https://www.themealdb.com/images/media/meals/44bzep1761848278.jpg",
-   "views7": 8639,
-   "prev7": 9571,
-   "change": -10
+   "views7": 8565,
+   "prev7": 9616,
+   "change": -11
   },
   {
    "dish": "Baklava",
@@ -50,9 +50,9 @@
    "id": "53279",
    "recipe": "Baklava with spiced nuts, ricotta & chocolate",
    "thumb": "https://www.themealdb.com/images/media/meals/ytme8t1764111401.jpg",
-   "views7": 7044,
-   "prev7": 8093,
-   "change": -13
+   "views7": 7054,
+   "prev7": 7814,
+   "change": -10
   },
   {
    "dish": "Pho",
@@ -60,9 +60,9 @@
    "id": "53238",
    "recipe": "Beef pho",
    "thumb": "https://www.themealdb.com/images/media/meals/pbzcrx1763765096.jpg",
-   "views7": 6932,
-   "prev7": 7680,
-   "change": -10
+   "views7": 6919,
+   "prev7": 7642,
+   "change": -9
   },
   {
    "dish": "Ramen",
@@ -70,8 +70,8 @@
    "id": "53383",
    "recipe": "Ramen Noodles with Boiled Egg",
    "thumb": "https://www.themealdb.com/images/media/meals/ip5xtp1769779958.jpg",
-   "views7": 6632,
-   "prev7": 8193,
+   "views7": 6533,
+   "prev7": 8091,
    "change": -19
   },
   {
@@ -80,8 +80,8 @@
    "id": "53296",
    "recipe": "Sauerkraut pierogi",
    "thumb": "https://www.themealdb.com/images/media/meals/ckbx1h1764123606.jpg",
-   "views7": 5922,
-   "prev7": 6881,
+   "views7": 5811,
+   "prev7": 6775,
    "change": -14
   },
   {
@@ -90,9 +90,9 @@
    "id": "53078",
    "recipe": "Beetroot Soup (Borscht)",
    "thumb": "https://www.themealdb.com/images/media/meals/zadvgb1699012544.jpg",
-   "views7": 5878,
-   "prev7": 6398,
-   "change": -8
+   "views7": 5765,
+   "prev7": 6392,
+   "change": -10
   },
   {
    "dish": "Falafel",
@@ -100,19 +100,9 @@
    "id": "53266",
    "recipe": "Falafel",
    "thumb": "https://www.themealdb.com/images/media/meals/u5e9qq1763795441.jpg",
-   "views7": 5511,
-   "prev7": 6208,
-   "change": -11
-  },
-  {
-   "dish": "Biryani",
-   "wiki": "Biryani",
-   "id": "52805",
-   "recipe": "Lamb Biryani",
-   "thumb": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
-   "views7": 5278,
-   "prev7": 5375,
-   "change": -2
+   "views7": 5371,
+   "prev7": 6223,
+   "change": -14
   },
   {
    "dish": "Macaroni and cheese",
@@ -120,9 +110,19 @@
    "id": "52818",
    "recipe": "Chicken Fajita Mac and Cheese",
    "thumb": "https://www.themealdb.com/images/media/meals/qrqywr1503066605.jpg",
-   "views7": 5090,
-   "prev7": 9150,
-   "change": -44
+   "views7": 4972,
+   "prev7": 8055,
+   "change": -38
+  },
+  {
+   "dish": "Biryani",
+   "wiki": "Biryani",
+   "id": "52805",
+   "recipe": "Lamb Biryani",
+   "thumb": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
+   "views7": 4947,
+   "prev7": 5562,
+   "change": -11
   },
   {
    "dish": "Shakshouka",
@@ -130,9 +130,9 @@
    "id": "52963",
    "recipe": "Shakshuka",
    "thumb": "https://www.themealdb.com/images/media/meals/g373701551450225.jpg",
-   "views7": 4906,
-   "prev7": 8952,
-   "change": -45
+   "views7": 4832,
+   "prev7": 8500,
+   "change": -43
   },
   {
    "dish": "Couscous",
@@ -140,8 +140,8 @@
    "id": "52850",
    "recipe": "Chicken Couscous",
    "thumb": "https://www.themealdb.com/images/media/meals/qxytrx1511304021.jpg",
-   "views7": 4852,
-   "prev7": 6295,
+   "views7": 4755,
+   "prev7": 6189,
    "change": -23
   },
   {
@@ -150,8 +150,8 @@
    "id": "52804",
    "recipe": "Poutine",
    "thumb": "https://www.themealdb.com/images/media/meals/uuyrrx1487327597.jpg",
-   "views7": 4822,
-   "prev7": 5534,
+   "views7": 4728,
+   "prev7": 5440,
    "change": -13
   },
   {
@@ -160,9 +160,9 @@
    "id": "53269",
    "recipe": "Hummus",
    "thumb": "https://www.themealdb.com/images/media/meals/gpon5u1763801180.jpg",
-   "views7": 4456,
-   "prev7": 5154,
-   "change": -14
+   "views7": 4669,
+   "prev7": 4590,
+   "change": 2
   },
   {
    "dish": "Chili con carne",
@@ -170,9 +170,9 @@
    "id": "52826",
    "recipe": "Braised Beef Chilli",
    "thumb": "https://www.themealdb.com/images/media/meals/uuqvwu1504629254.jpg",
-   "views7": 4340,
-   "prev7": 5065,
-   "change": -14
+   "views7": 4332,
+   "prev7": 4991,
+   "change": -13
   },
   {
    "dish": "Taco",
@@ -180,9 +180,9 @@
    "id": "52819",
    "recipe": "Cajun spiced fish tacos",
    "thumb": "https://www.themealdb.com/images/media/meals/uvuyxu1503067369.jpg",
-   "views7": 4248,
-   "prev7": 4338,
-   "change": -2
+   "views7": 4181,
+   "prev7": 4450,
+   "change": -6
   },
   {
    "dish": "Doughnut",
@@ -190,29 +190,9 @@
    "id": "53393",
    "recipe": "Dutch doughnuts",
    "thumb": "https://www.themealdb.com/images/media/meals/cz1d6v1777627421.jpg",
-   "views7": 4229,
-   "prev7": 5212,
-   "change": -19
-  },
-  {
-   "dish": "Full breakfast",
-   "wiki": "Full breakfast",
-   "id": "52896",
-   "recipe": "Full English Breakfast",
-   "thumb": "https://www.themealdb.com/images/media/meals/sqrtwu1511721265.jpg",
-   "views7": 4102,
-   "prev7": 4152,
-   "change": -1
-  },
-  {
-   "dish": "Paella",
-   "wiki": "Paella",
-   "id": "53151",
-   "recipe": "Paella",
-   "thumb": "https://www.themealdb.com/images/media/meals/9bl20p1763248192.jpg",
-   "views7": 4088,
-   "prev7": 4767,
-   "change": -14
+   "views7": 4138,
+   "prev7": 5190,
+   "change": -20
   },
   {
    "dish": "Goulash",
@@ -220,19 +200,29 @@
    "id": "53301",
    "recipe": "Pork & sauerkraut goulash",
    "thumb": "https://www.themealdb.com/images/media/meals/cyuhwp1764362103.jpg",
-   "views7": 4045,
-   "prev7": 4660,
-   "change": -13
+   "views7": 4054,
+   "prev7": 4505,
+   "change": -10
   },
   {
-   "dish": "Pad thai",
-   "wiki": "Pad thai",
-   "id": "53191",
-   "recipe": "Pad Thai",
-   "thumb": "https://www.themealdb.com/images/media/meals/rg9ze01763479093.jpg",
-   "views7": 4016,
-   "prev7": 4376,
-   "change": -8
+   "dish": "Paella",
+   "wiki": "Paella",
+   "id": "53151",
+   "recipe": "Paella",
+   "thumb": "https://www.themealdb.com/images/media/meals/9bl20p1763248192.jpg",
+   "views7": 4033,
+   "prev7": 4665,
+   "change": -14
+  },
+  {
+   "dish": "Full breakfast",
+   "wiki": "Full breakfast",
+   "id": "52896",
+   "recipe": "Full English Breakfast",
+   "thumb": "https://www.themealdb.com/images/media/meals/sqrtwu1511721265.jpg",
+   "views7": 4020,
+   "prev7": 4179,
+   "change": -4
   },
   {
    "dish": "Bolognese sauce",
@@ -240,9 +230,19 @@
    "id": "52770",
    "recipe": "Spaghetti Bolognese",
    "thumb": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
-   "views7": 3924,
-   "prev7": 4173,
-   "change": -6
+   "views7": 3834,
+   "prev7": 4164,
+   "change": -8
+  },
+  {
+   "dish": "Pad thai",
+   "wiki": "Pad thai",
+   "id": "53191",
+   "recipe": "Pad Thai",
+   "thumb": "https://www.themealdb.com/images/media/meals/rg9ze01763479093.jpg",
+   "views7": 3782,
+   "prev7": 4439,
+   "change": -15
   },
   {
    "dish": "Carbonara",
@@ -250,19 +250,9 @@
    "id": "52982",
    "recipe": "Spaghetti alla Carbonara",
    "thumb": "https://www.themealdb.com/images/media/meals/llcbn01574260722.jpg",
-   "views7": 3824,
-   "prev7": 5197,
-   "change": -26
-  },
-  {
-   "dish": "Shepherd's pie",
-   "wiki": "Shepherd's pie",
-   "id": "53000",
-   "recipe": "Vegetable Shepherds Pie",
-   "thumb": "https://www.themealdb.com/images/media/meals/w8umt11583268117.jpg",
-   "views7": 3661,
-   "prev7": 5352,
-   "change": -32
+   "views7": 3771,
+   "prev7": 4925,
+   "change": -23
   },
   {
    "dish": "Ratatouille",
@@ -270,19 +260,19 @@
    "id": "52908",
    "recipe": "Ratatouille",
    "thumb": "https://www.themealdb.com/images/media/meals/wrpwuu1511786491.jpg",
-   "views7": 3610,
-   "prev7": 4054,
+   "views7": 3584,
+   "prev7": 4012,
    "change": -11
   },
   {
-   "dish": "Fried chicken",
-   "wiki": "Fried chicken",
-   "id": "52813",
-   "recipe": "Kentucky Fried Chicken",
-   "thumb": "https://www.themealdb.com/images/media/meals/40r49m1763197022.jpg",
-   "views7": 3556,
-   "prev7": 4889,
-   "change": -27
+   "dish": "Shepherd's pie",
+   "wiki": "Shepherd's pie",
+   "id": "53000",
+   "recipe": "Vegetable Shepherds Pie",
+   "thumb": "https://www.themealdb.com/images/media/meals/w8umt11583268117.jpg",
+   "views7": 3571,
+   "prev7": 5011,
+   "change": -29
   },
   {
    "dish": "Kebab",
@@ -290,9 +280,19 @@
    "id": "53262",
    "recipe": "Adana kebab",
    "thumb": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg",
-   "views7": 3533,
-   "prev7": 3936,
-   "change": -10
+   "views7": 3474,
+   "prev7": 3934,
+   "change": -12
+  },
+  {
+   "dish": "Fried chicken",
+   "wiki": "Fried chicken",
+   "id": "52813",
+   "recipe": "Kentucky Fried Chicken",
+   "thumb": "https://www.themealdb.com/images/media/meals/40r49m1763197022.jpg",
+   "views7": 3466,
+   "prev7": 4435,
+   "change": -22
   },
   {
    "dish": "Pancake",
@@ -300,19 +300,9 @@
    "id": "52854",
    "recipe": "Pancakes",
    "thumb": "https://www.themealdb.com/images/media/meals/rwuyqx1511383174.jpg",
-   "views7": 3530,
-   "prev7": 4092,
+   "views7": 3465,
+   "prev7": 4050,
    "change": -14
-  },
-  {
-   "dish": "Churro",
-   "wiki": "Churro",
-   "id": "53153",
-   "recipe": "Churros",
-   "thumb": "https://www.themealdb.com/images/media/meals/nxnny61763250596.jpg",
-   "views7": 3470,
-   "prev7": 3981,
-   "change": -13
   },
   {
    "dish": "Empanada",
@@ -320,8 +310,18 @@
    "id": "53134",
    "recipe": "Empanadas",
    "thumb": "https://www.themealdb.com/images/media/meals/q99te31763075494.jpg",
-   "views7": 3467,
-   "prev7": 4152,
+   "views7": 3455,
+   "prev7": 4093,
+   "change": -16
+  },
+  {
+   "dish": "Churro",
+   "wiki": "Churro",
+   "id": "53153",
+   "recipe": "Churros",
+   "thumb": "https://www.themealdb.com/images/media/meals/nxnny61763250596.jpg",
+   "views7": 3383,
+   "prev7": 4028,
    "change": -16
   },
   {
@@ -330,9 +330,9 @@
    "id": "52844",
    "recipe": "Lasagne",
    "thumb": "https://www.themealdb.com/images/media/meals/wtsvxx1511296896.jpg",
-   "views7": 3406,
-   "prev7": 3811,
-   "change": -11
+   "views7": 3332,
+   "prev7": 3775,
+   "change": -12
   },
   {
    "dish": "Eggs Benedict",
@@ -340,9 +340,9 @@
    "id": "52962",
    "recipe": "Salmon Eggs Eggs Benedict",
    "thumb": "https://www.themealdb.com/images/media/meals/1550440197.jpg",
-   "views7": 3391,
-   "prev7": 5394,
-   "change": -37
+   "views7": 3263,
+   "prev7": 5321,
+   "change": -39
   },
   {
    "dish": "Kung Pao chicken",
@@ -350,9 +350,9 @@
    "id": "52945",
    "recipe": "Kung Pao Chicken",
    "thumb": "https://www.themealdb.com/images/media/meals/1525872624.jpg",
-   "views7": 3194,
-   "prev7": 3515,
-   "change": -9
+   "views7": 3159,
+   "prev7": 3543,
+   "change": -11
   },
   {
    "dish": "Cheesecake",
@@ -360,9 +360,9 @@
    "id": "52858",
    "recipe": "New York cheesecake",
    "thumb": "https://www.themealdb.com/images/media/meals/swttys1511385853.jpg",
-   "views7": 3104,
-   "prev7": 3898,
-   "change": -20
+   "views7": 3092,
+   "prev7": 3824,
+   "change": -19
   },
   {
    "dish": "Risotto",
@@ -370,29 +370,9 @@
    "id": "52823",
    "recipe": "Salmon Prawn Risotto",
    "thumb": "https://www.themealdb.com/images/media/meals/xxrxux1503070723.jpg",
-   "views7": 3035,
-   "prev7": 3544,
-   "change": -14
-  },
-  {
-   "dish": "Beef Stroganoff",
-   "wiki": "Beef Stroganoff",
-   "id": "52834",
-   "recipe": "Beef stroganoff",
-   "thumb": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
-   "views7": 2939,
-   "prev7": 3938,
-   "change": -25
-  },
-  {
-   "dish": "Sticky toffee pudding",
-   "wiki": "Sticky toffee pudding",
-   "id": "52883",
-   "recipe": "Sticky Toffee Pudding",
-   "thumb": "https://www.themealdb.com/images/media/meals/xqqqtu1511637379.jpg",
-   "views7": 2932,
-   "prev7": 3775,
-   "change": -22
+   "views7": 2952,
+   "prev7": 3460,
+   "change": -15
   },
   {
    "dish": "Beef bourguignon",
@@ -400,9 +380,29 @@
    "id": "52904",
    "recipe": "Beef Bourguignon",
    "thumb": "https://www.themealdb.com/images/media/meals/vtqxtu1511784197.jpg",
-   "views7": 2902,
-   "prev7": 3130,
-   "change": -7
+   "views7": 2876,
+   "prev7": 3122,
+   "change": -8
+  },
+  {
+   "dish": "Beef Stroganoff",
+   "wiki": "Beef Stroganoff",
+   "id": "52834",
+   "recipe": "Beef stroganoff",
+   "thumb": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
+   "views7": 2874,
+   "prev7": 3935,
+   "change": -27
+  },
+  {
+   "dish": "Sticky toffee pudding",
+   "wiki": "Sticky toffee pudding",
+   "id": "52883",
+   "recipe": "Sticky Toffee Pudding",
+   "thumb": "https://www.themealdb.com/images/media/meals/xqqqtu1511637379.jpg",
+   "views7": 2739,
+   "prev7": 3604,
+   "change": -24
   },
   {
    "dish": "Crème brûlée",
@@ -410,9 +410,9 @@
    "id": "52917",
    "recipe": "White chocolate creme brulee",
    "thumb": "https://www.themealdb.com/images/media/meals/uryqru1511798039.jpg",
-   "views7": 2784,
-   "prev7": 3175,
-   "change": -12
+   "views7": 2714,
+   "prev7": 3127,
+   "change": -13
   },
   {
    "dish": "Waffle",
@@ -420,19 +420,9 @@
    "id": "53578",
    "recipe": "Gingerbread Waffles",
    "thumb": "https://www.themealdb.com/images/media/meals/0wmns51784837949.jpg",
-   "views7": 2734,
-   "prev7": 3383,
-   "change": -19
-  },
-  {
-   "dish": "Arepa",
-   "wiki": "Arepa",
-   "id": "53325",
-   "recipe": "Venezuelan Arepas",
-   "thumb": "https://www.themealdb.com/images/media/meals/3hcy191764376285.jpg",
-   "views7": 2351,
-   "prev7": 2854,
-   "change": -18
+   "views7": 2600,
+   "prev7": 3422,
+   "change": -24
   },
   {
    "dish": "Coq au vin",
@@ -440,9 +430,19 @@
    "id": "52832",
    "recipe": "Coq au vin",
    "thumb": "https://www.themealdb.com/images/media/meals/qstyvs1505931190.jpg",
-   "views7": 2318,
-   "prev7": 2430,
-   "change": -5
+   "views7": 2314,
+   "prev7": 2390,
+   "change": -3
+  },
+  {
+   "dish": "Arepa",
+   "wiki": "Arepa",
+   "id": "53325",
+   "recipe": "Venezuelan Arepas",
+   "thumb": "https://www.themealdb.com/images/media/meals/3hcy191764376285.jpg",
+   "views7": 2299,
+   "prev7": 2814,
+   "change": -18
   },
   {
    "dish": "Toad in the hole",
@@ -450,59 +450,9 @@
    "id": "52822",
    "recipe": "Toad In The Hole",
    "thumb": "https://www.themealdb.com/images/media/meals/ytuvwr1503070420.jpg",
-   "views7": 2313,
-   "prev7": 2502,
-   "change": -8
-  },
-  {
-   "dish": "Moussaka",
-   "wiki": "Moussaka",
-   "id": "53006",
-   "recipe": "Moussaka",
-   "thumb": "https://www.themealdb.com/images/media/meals/ctg8jd1585563097.jpg",
-   "views7": 2020,
-   "prev7": 2795,
-   "change": -28
-  },
-  {
-   "dish": "Key lime pie",
-   "wiki": "Key lime pie",
-   "id": "52859",
-   "recipe": "Key Lime Pie",
-   "thumb": "https://www.themealdb.com/images/media/meals/qpqtuu1511386216.jpg",
-   "views7": 2007,
-   "prev7": 1971,
-   "change": 2
-  },
-  {
-   "dish": "Apple pie",
-   "wiki": "Apple pie",
-   "id": "53575",
-   "recipe": "Apple Pie",
-   "thumb": "https://www.themealdb.com/images/media/meals/stnxzp1784835840.jpg",
-   "views7": 1992,
-   "prev7": 2476,
-   "change": -20
-  },
-  {
-   "dish": "Tonkatsu",
-   "wiki": "Tonkatsu",
-   "id": "53032",
-   "recipe": "Tonkatsu pork",
-   "thumb": "https://www.themealdb.com/images/media/meals/lwsnkl1604181187.jpg",
-   "views7": 1988,
-   "prev7": 3086,
-   "change": -36
-  },
-  {
-   "dish": "Cinnamon roll",
-   "wiki": "Cinnamon roll",
-   "id": "53116",
-   "recipe": "Cinnamon buns",
-   "thumb": "https://www.themealdb.com/images/media/meals/as88dq1762772486.jpg",
-   "views7": 1981,
-   "prev7": 3077,
-   "change": -36
+   "views7": 2190,
+   "prev7": 2612,
+   "change": -16
   },
   {
    "dish": "Omelette",
@@ -510,9 +460,59 @@
    "id": "52915",
    "recipe": "French Omelette",
    "thumb": "https://www.themealdb.com/images/media/meals/yvpuuy1511797244.jpg",
-   "views7": 1958,
-   "prev7": 2211,
-   "change": -11
+   "views7": 2051,
+   "prev7": 2214,
+   "change": -7
+  },
+  {
+   "dish": "Apple pie",
+   "wiki": "Apple pie",
+   "id": "53575",
+   "recipe": "Apple Pie",
+   "thumb": "https://www.themealdb.com/images/media/meals/stnxzp1784835840.jpg",
+   "views7": 2005,
+   "prev7": 2450,
+   "change": -18
+  },
+  {
+   "dish": "Moussaka",
+   "wiki": "Moussaka",
+   "id": "53006",
+   "recipe": "Moussaka",
+   "thumb": "https://www.themealdb.com/images/media/meals/ctg8jd1585563097.jpg",
+   "views7": 2003,
+   "prev7": 2611,
+   "change": -23
+  },
+  {
+   "dish": "Key lime pie",
+   "wiki": "Key lime pie",
+   "id": "52859",
+   "recipe": "Key Lime Pie",
+   "thumb": "https://www.themealdb.com/images/media/meals/qpqtuu1511386216.jpg",
+   "views7": 1992,
+   "prev7": 1942,
+   "change": 3
+  },
+  {
+   "dish": "Cinnamon roll",
+   "wiki": "Cinnamon roll",
+   "id": "53116",
+   "recipe": "Cinnamon buns",
+   "thumb": "https://www.themealdb.com/images/media/meals/as88dq1762772486.jpg",
+   "views7": 1961,
+   "prev7": 2971,
+   "change": -34
+  },
+  {
+   "dish": "Tonkatsu",
+   "wiki": "Tonkatsu",
+   "id": "53032",
+   "recipe": "Tonkatsu pork",
+   "thumb": "https://www.themealdb.com/images/media/meals/lwsnkl1604181187.jpg",
+   "views7": 1933,
+   "prev7": 3143,
+   "change": -38
   },
   {
    "dish": "Teriyaki",
@@ -520,8 +520,8 @@
    "id": "52773",
    "recipe": "Honey Teriyaki Salmon",
    "thumb": "https://www.themealdb.com/images/media/meals/xxyupu1468262513.jpg",
-   "views7": 1949,
-   "prev7": 2643,
+   "views7": 1929,
+   "prev7": 2619,
    "change": -26
   },
   {
@@ -530,9 +530,9 @@
    "id": "52843",
    "recipe": "Lamb Tagine",
    "thumb": "https://www.themealdb.com/images/media/meals/yuwtuu1511295751.jpg",
-   "views7": 1911,
-   "prev7": 2032,
-   "change": -6
+   "views7": 1802,
+   "prev7": 2117,
+   "change": -15
   },
   {
    "dish": "Dal",
@@ -540,9 +540,19 @@
    "id": "52785",
    "recipe": "Dal fry",
    "thumb": "https://www.themealdb.com/images/media/meals/wuxrtu1483564410.jpg",
-   "views7": 1795,
-   "prev7": 2034,
-   "change": -12
+   "views7": 1739,
+   "prev7": 2023,
+   "change": -14
+  },
+  {
+   "dish": "Eton mess",
+   "wiki": "Eton mess",
+   "id": "52791",
+   "recipe": "Eton Mess",
+   "thumb": "https://www.themealdb.com/images/media/meals/uuxwvq1483907861.jpg",
+   "views7": 1717,
+   "prev7": 2299,
+   "change": -25
   },
   {
    "dish": "Fried rice",
@@ -550,8 +560,8 @@
    "id": "53367",
    "recipe": "Chicken Fried Rice",
    "thumb": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
-   "views7": 1739,
-   "prev7": 2012,
+   "views7": 1705,
+   "prev7": 1972,
    "change": -14
   },
   {
@@ -560,19 +570,9 @@
    "id": "52808",
    "recipe": "Lamb Rogan josh",
    "thumb": "https://www.themealdb.com/images/media/meals/vvstvq1487342592.jpg",
-   "views7": 1707,
-   "prev7": 2026,
-   "change": -16
-  },
-  {
-   "dish": "Eton mess",
-   "wiki": "Eton mess",
-   "id": "52791",
-   "recipe": "Eton Mess",
-   "thumb": "https://www.themealdb.com/images/media/meals/uuxwvq1483907861.jpg",
-   "views7": 1706,
-   "prev7": 2583,
-   "change": -34
+   "views7": 1666,
+   "prev7": 1998,
+   "change": -17
   },
   {
    "dish": "Clam chowder",
@@ -580,9 +580,9 @@
    "id": "52840",
    "recipe": "Clam chowder",
    "thumb": "https://www.themealdb.com/images/media/meals/rvtvuw1511190488.jpg",
-   "views7": 1614,
-   "prev7": 1561,
-   "change": 3
+   "views7": 1591,
+   "prev7": 1591,
+   "change": 0
   },
   {
    "dish": "Nasi lemak",
@@ -590,9 +590,9 @@
    "id": "53051",
    "recipe": "Nasi lemak",
    "thumb": "https://www.themealdb.com/images/media/meals/wai9bw1619788844.jpg",
-   "views7": 1552,
-   "prev7": 1585,
-   "change": -2
+   "views7": 1528,
+   "prev7": 1593,
+   "change": -4
   },
   {
    "dish": "Kedgeree",
@@ -600,19 +600,9 @@
    "id": "52887",
    "recipe": "Kedgeree",
    "thumb": "https://www.themealdb.com/images/media/meals/utxqpt1511639216.jpg",
-   "views7": 1522,
-   "prev7": 2169,
-   "change": -30
-  },
-  {
-   "dish": "Laksa",
-   "wiki": "Laksa",
-   "id": "52821",
-   "recipe": "Laksa King Prawn Noodles",
-   "thumb": "https://www.themealdb.com/images/media/meals/rvypwy1503069308.jpg",
-   "views7": 1513,
-   "prev7": 2097,
-   "change": -28
+   "views7": 1491,
+   "prev7": 2056,
+   "change": -27
   },
   {
    "dish": "Meatball",
@@ -620,9 +610,19 @@
    "id": "53277",
    "recipe": "Lamb & apricot meatballs",
    "thumb": "https://www.themealdb.com/images/media/meals/72fgzj1764109947.jpg",
-   "views7": 1510,
-   "prev7": 1701,
-   "change": -11
+   "views7": 1485,
+   "prev7": 1641,
+   "change": -10
+  },
+  {
+   "dish": "Laksa",
+   "wiki": "Laksa",
+   "id": "52821",
+   "recipe": "Laksa King Prawn Noodles",
+   "thumb": "https://www.themealdb.com/images/media/meals/rvypwy1503069308.jpg",
+   "views7": 1483,
+   "prev7": 2081,
+   "change": -29
   },
   {
    "dish": "Chocolate brownie",
@@ -630,9 +630,9 @@
    "id": "52860",
    "recipe": "Chocolate Raspberry Brownies",
    "thumb": "https://www.themealdb.com/images/media/meals/yypvst1511386427.jpg",
-   "views7": 1412,
-   "prev7": 2216,
-   "change": -36
+   "views7": 1387,
+   "prev7": 2191,
+   "change": -37
   },
   {
    "dish": "Bakewell tart",
@@ -640,19 +640,9 @@
    "id": "52767",
    "recipe": "Bakewell tart",
    "thumb": "https://www.themealdb.com/images/media/meals/wyrqqq1468233628.jpg",
-   "views7": 1258,
-   "prev7": 6235,
-   "change": -80
-  },
-  {
-   "dish": "Jerk",
-   "wiki": "Jerk (cooking)",
-   "id": "52937",
-   "recipe": "Jerk chicken with rice & peas",
-   "thumb": "https://www.themealdb.com/images/media/meals/tytyxu1515363282.jpg",
-   "views7": 1163,
-   "prev7": 1266,
-   "change": -8
+   "views7": 1206,
+   "prev7": 6253,
+   "change": -81
   },
   {
    "dish": "Rendang",
@@ -660,9 +650,19 @@
    "id": "53053",
    "recipe": "Beef Rendang",
    "thumb": "https://www.themealdb.com/images/media/meals/bc8v651619789840.jpg",
-   "views7": 1157,
-   "prev7": 1213,
-   "change": -5
+   "views7": 1170,
+   "prev7": 1203,
+   "change": -3
+  },
+  {
+   "dish": "Jerk",
+   "wiki": "Jerk (cooking)",
+   "id": "52937",
+   "recipe": "Jerk chicken with rice & peas",
+   "thumb": "https://www.themealdb.com/images/media/meals/tytyxu1515363282.jpg",
+   "views7": 1152,
+   "prev7": 1286,
+   "change": -10
   },
   {
    "dish": "Flan",
@@ -670,19 +670,9 @@
    "id": "53322",
    "recipe": "Flan",
    "thumb": "https://www.themealdb.com/images/media/meals/0s80wo1764374393.jpg",
-   "views7": 1061,
-   "prev7": 1105,
-   "change": -4
-  },
-  {
-   "dish": "Pumpkin pie",
-   "wiki": "Pumpkin pie",
-   "id": "52857",
-   "recipe": "Pumpkin Pie",
-   "thumb": "https://www.themealdb.com/images/media/meals/usuqtp1511385394.jpg",
-   "views7": 1044,
-   "prev7": 1883,
-   "change": -45
+   "views7": 1068,
+   "prev7": 1091,
+   "change": -2
   },
   {
    "dish": "Pecan pie",
@@ -690,19 +680,19 @@
    "id": "52856",
    "recipe": "Choc Chip Pecan Pie",
    "thumb": "https://www.themealdb.com/images/media/meals/rqvwxt1511384809.jpg",
-   "views7": 1032,
-   "prev7": 1311,
-   "change": -21
+   "views7": 1016,
+   "prev7": 1225,
+   "change": -17
   },
   {
-   "dish": "Carrot cake",
-   "wiki": "Carrot cake",
-   "id": "52897",
-   "recipe": "Carrot Cake",
-   "thumb": "https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg",
-   "views7": 992,
-   "prev7": 1313,
-   "change": -24
+   "dish": "Pumpkin pie",
+   "wiki": "Pumpkin pie",
+   "id": "52857",
+   "recipe": "Pumpkin Pie",
+   "thumb": "https://www.themealdb.com/images/media/meals/usuqtp1511385394.jpg",
+   "views7": 1013,
+   "prev7": 1799,
+   "change": -44
   },
   {
    "dish": "Feijoada",
@@ -710,9 +700,19 @@
    "id": "53482",
    "recipe": "Black bean & meat stew - feijoada",
    "thumb": "https://www.themealdb.com/images/media/meals/xrxz7h1782592711.jpg",
-   "views7": 982,
-   "prev7": 1047,
-   "change": -6
+   "views7": 979,
+   "prev7": 1071,
+   "change": -9
+  },
+  {
+   "dish": "Carrot cake",
+   "wiki": "Carrot cake",
+   "id": "52897",
+   "recipe": "Carrot Cake",
+   "thumb": "https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg",
+   "views7": 959,
+   "prev7": 1296,
+   "change": -26
   },
   {
    "dish": "Treacle tart",
@@ -720,19 +720,9 @@
    "id": "52892",
    "recipe": "Treacle Tart",
    "thumb": "https://www.themealdb.com/images/media/meals/wprvrw1511641295.jpg",
-   "views7": 964,
-   "prev7": 1388,
-   "change": -31
-  },
-  {
-   "dish": "Lancashire hotpot",
-   "wiki": "Lancashire hotpot",
-   "id": "52884",
-   "recipe": "Lancashire hotpot",
-   "thumb": "https://www.themealdb.com/images/media/meals/uttrxw1511637813.jpg",
-   "views7": 736,
-   "prev7": 837,
-   "change": -12
+   "views7": 922,
+   "prev7": 1261,
+   "change": -27
   },
   {
    "dish": "Bread and butter pudding",
@@ -740,9 +730,19 @@
    "id": "52792",
    "recipe": "Bread and Butter Pudding",
    "thumb": "https://www.themealdb.com/images/media/meals/xqwwpy1483908697.jpg",
-   "views7": 690,
-   "prev7": 843,
-   "change": -18
+   "views7": 667,
+   "prev7": 827,
+   "change": -19
+  },
+  {
+   "dish": "Lancashire hotpot",
+   "wiki": "Lancashire hotpot",
+   "id": "52884",
+   "recipe": "Lancashire hotpot",
+   "thumb": "https://www.themealdb.com/images/media/meals/uttrxw1511637813.jpg",
+   "views7": 660,
+   "prev7": 875,
+   "change": -25
   },
   {
    "dish": "Sweet and sour",
@@ -750,9 +750,9 @@
    "id": "52949",
    "recipe": "Sweet and Sour Pork",
    "thumb": "https://www.themealdb.com/images/media/meals/1529442316.jpg",
-   "views7": 602,
-   "prev7": 662,
-   "change": -9
+   "views7": 597,
+   "prev7": 651,
+   "change": -8
   },
   {
    "dish": "Thai curry",
@@ -760,9 +760,9 @@
    "id": "52814",
    "recipe": "Thai Green Curry",
    "thumb": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg",
-   "views7": 560,
-   "prev7": 584,
-   "change": -4
+   "views7": 562,
+   "prev7": 564,
+   "change": 0
   },
   {
    "dish": "Osso buco",
@@ -770,9 +770,9 @@
    "id": "52810",
    "recipe": "Osso Buco alla Milanese",
    "thumb": "https://www.themealdb.com/images/media/meals/wwuqvt1487345467.jpg",
-   "views7": 72,
-   "prev7": 106,
-   "change": -32
+   "views7": 76,
+   "prev7": 95,
+   "change": -20
   },
   {
    "dish": "Beef stew",
@@ -780,9 +780,9 @@
    "id": "53211",
    "recipe": "Lemongrass beef stew with noodles",
    "thumb": "https://www.themealdb.com/images/media/meals/ntafxw1763586291.jpg",
-   "views7": 72,
-   "prev7": 86,
-   "change": -16
+   "views7": 73,
+   "prev7": 91,
+   "change": -20
   }
  ]
 }
